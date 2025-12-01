@@ -1,0 +1,15 @@
+<link rel="stylesheet" href="/style.css">
+<div class="navDiv">
+<ul class="list">
+    <% if(user){%>
+    <li class="listItem"><a href="/">Homepage</a></li>
+    <li><a href="/search">Search</a></li>
+    <li><a href="/auth/logout">Logout</a></li>
+    <%}else{%>
+    <li class="listItem"><a href="/">Homepage</a></li>
+    <li><a href="/search">Search</a></li>
+    <li><a href="/auth/login">Login</a></li>
+    <li><a href="/auth/register">Registry</a></li>
+    <%}%>
+</ul>
+</div>

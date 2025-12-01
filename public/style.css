@@ -1,0 +1,95 @@
+:root {
+    --padding-side-size:30px;
+}
+
+body {
+    background-color: rgb(161, 161, 161);
+    justify-content: center;
+    align-items: center;
+}
+
+a {
+    color:black;
+    text-decoration: none;
+}
+
+a:hover {
+    font-weight: bold;
+}
+
+h1 {
+    text-align: center;
+}
+
+.list {
+    text-align: center;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    font-size: 20px;
+
+}
+
+.list {
+    size: 100px;
+}
+
+.navDiv {
+    background-color: #686868;
+    display: block;
+    width: fit-content;
+    padding: 20px;
+    padding-left: var(--padding-side-size);
+    padding-right: var(--padding-side-size);
+    padding-bottom: 30px;
+    margin: 0 auto;
+    border-radius: 10px;
+    box-shadow: 0 0 10px black;
+}
+
+.authDiv {
+    background-color: #686868;
+    display: block;
+    width: 350px;
+    padding: 30px;
+    padding-left: var(--padding-side-size);
+    padding-right: var(--padding-side-size);
+    padding-bottom: 30px;
+    margin: 0 auto;
+    margin-top: 60px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px black;
+}
+
+.registerButton {
+    background-color: white;
+}
+
+input {
+    background: #eee;
+    color: #333;
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: none;
+    outline:none;
+    font-size: 16px;
+    margin-bottom:20px;
+}
+
+h2 {
+    font-size: 25px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    color: #000000;
+    font-weight: 500;
+    margin-bottom: 20px;
+    transition: 0.5s;
+}

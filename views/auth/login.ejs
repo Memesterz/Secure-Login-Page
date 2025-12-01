@@ -1,0 +1,24 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Login Page</h1>
+    <%-include('../partials/nav.ejs')%>
+    <div class="authContainer">
+    <form action="/auth/login" method="POST">
+    <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+    <div class="authDiv">
+    <ul class="list">
+        <li><h2>Login Here</h2></li>
+        <li><input name="username" placeholder="Username" required autocomplete="true"></li>
+        <li><input name="password" placeholder="Password" required autocomplete="false"></li>
+    </ul>
+    <button class="registerButton">Login</button>
+    </div>
+    </form>
+    </div>
+</body>
+</html>
